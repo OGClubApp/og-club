@@ -1,12 +1,14 @@
 # OG Club Roadmap
 
-Season 1 is live. Earn $OGC points, complete tasks, and invite friends.
+OG Club is live. Earn $OGC Points, complete tasks, and invite friends.
 Token details will be announced closer to TGE.
 
 | Phase | Milestone |
 | --- | --- |
-| December 2026 | **Season 1 Live** — account-age ranks, Private Black membership card, daily spin, tasks, referrals, and wallet |
-| January 2027 | **Community Growth** — new tasks, partner campaigns, and community events |
+| December 2026 | **Launch (Done)** — OG Club live inside Telegram: account-age ranks, Private Black membership card, Daily Spin, tasks, referrals, and a wallet with TON Connect and a USDT TRC-20 address. Official X account @OGClubApp live, full $OGC tokenomics already published in the app |
+| December 2026 | **Community Growth (Live)** — Daily / Weekly / Monthly leaderboard with Top 100 rewards paid automatically after reset, new games (Mystery Box, Scratch Card, Slot), giveaways, X tasks, and partner and ambassador campaigns with tracked results |
+| December 2026 | **Point Swap (Live)** — Swap open in the Wallet: 100 $OGC Points = 1 $OGC Token Allocation, withdrawable at TGE. Proof ID on every reward credit |
+| January 2027 | **Pre-TGE Preparation** — allocation snapshot and claim preparation, liquidity and listing preparation, security checks, and public landing page |
 | February 2027 | **TGE (Planned)** — token generation event; final details announced closer to the date |
 | Q2 2027 | **Partner Tasks & Ads** — paid tasks for partner projects and rewarded experiences inside the app |
 | Q3 2027 | **Premium Features** — premium membership-card themes and member features |
