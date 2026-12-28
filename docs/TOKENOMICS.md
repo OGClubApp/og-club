@@ -1,7 +1,7 @@
 # $OGC Tokenomics (Draft)
 
 > This is the current draft allocation. Final token details will be announced
-> closer to TGE, planned for February 2027. This document is not a promise of
+> closer to TGE, planned for January 2027. This document is not a promise of
 > token value, listing, or payout.
 
 ## Supply
