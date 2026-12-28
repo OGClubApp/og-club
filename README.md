@@ -82,7 +82,7 @@ A giveaway is live for early members:
 ## Token Note
 
 $OGC points are in-app Season 1 reward points. Token details will be
-announced closer to TGE, which is planned for February 2027. Nothing in this
+announced closer to TGE, which is planned for January 2027. Nothing in this
 repository is a promise of token value, listing, or payout.
 
 ---
