@@ -1,0 +1,10 @@
+{
+  "name": "OG Club Card Pass",
+  "description": "Private Black membership Card Pass NFTs for OG Club. Your rank - Newbie, Regular, Veteran or OG - is based on your Telegram account age. Mint price: 1 GRAM.",
+  "image": "https://raw.githubusercontent.com/OGClubApp/og-club/main/nft/og.png",
+  "cover_image": "https://raw.githubusercontent.com/OGClubApp/og-club/main/nft/og.png",
+  "social_links": [
+    "https://t.me/OGClubapp",
+    "https://x.com/OGClubApp"
+  ]
+}
