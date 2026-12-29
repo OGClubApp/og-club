@@ -1,0 +1,24 @@
+{
+  "name": "OG Club Card Pass - Veteran Rank",
+  "description": "OG Club Private Black Card Pass. Rank is based on Telegram account age and verified by OG Club before mint. Holding this card is the on-chain pass for OG Club airdrop eligibility checks.",
+  "image": "https://raw.githubusercontent.com/OGClubApp/og-club/main/nft/veteran.png",
+  "animation_url": "https://raw.githubusercontent.com/OGClubApp/og-club/main/nft/veteran.mp4",
+  "attributes": [
+    {
+      "trait_type": "Rank",
+      "value": "Veteran"
+    },
+    {
+      "trait_type": "Telegram Age",
+      "value": "5-8 years"
+    },
+    {
+      "trait_type": "Card",
+      "value": "Private Black"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "3D"
+    }
+  ]
+}
